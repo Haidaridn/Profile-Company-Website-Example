@@ -1,0 +1,308 @@
+@font-face {
+  font-family: "BogueLight";
+  src: url("../fonts/Bogue-Light.ttf") format("truetype");
+  font-weight: light;
+  font-style: light;
+}
+
+body {
+  font-family: "Poppins";
+}
+
+.navbar {
+  padding: 15px;
+  margin-top: 10px;
+  margin-left: 70px;
+  margin-right: 70px;
+  border-radius: 50px;
+  box-shadow: 0 5px 7px rgba(200, 200, 200, 0.253);
+}
+
+.hero-section {
+  background: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop")
+    no-repeat center center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  color: white;
+  height: 100vh;
+  position: relative;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-family: "Poppins";
+  font-weight: 1;
+}
+
+.word-slider {
+  display: inline-block;
+  overflow: hidden;
+  height: 1em; /* Sesuaikan dengan ukuran font */
+  vertical-align: bottom;
+  position: relative;
+}
+
+.word-slider span {
+  display: block;
+  animation: slideWords 6s infinite;
+}
+
+@keyframes slideWords {
+  0% {
+    transform: translateY(0%);
+  }
+  33% {
+    transform: translateY(-100%);
+  }
+  66% {
+    transform: translateY(-200%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+section {
+  padding: 80px 0;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.section-title h2 {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.card {
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* section portfolio */
+
+.portfolio-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+  transform: scale(1.03);
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.portfolio-card:hover .overlay {
+  opacity: 1;
+}
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+.animate-pop {
+  transform: scale(0.9);
+  opacity: 0;
+  animation: popIn 0.8s ease forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.portfolio-section {
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+}
+
+/* ----------------- */
+
+.team-member img {
+  max-width: 150px;
+}
+.portfolio-item img {
+  transition: transform 0.3s;
+}
+.portfolio-item:hover img {
+  transform: scale(1.05);
+}
+
+/* section ourteam */
+
+.team-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.team-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover .team-img {
+  transform: scale(1.05);
+}
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+.animate-pop {
+  transform: scale(0.9);
+  opacity: 0;
+  animation: popIn 0.8s ease forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ----------------- */
+
+/* Section Contact Us */
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+.animate-slide {
+  transform: translateY(20px);
+  opacity: 0;
+  animation: slideUp 1s ease forwards;
+  animation-delay: 0.5s;
+}
+.animate-pop {
+  transform: scale(0.9);
+  opacity: 0;
+  animation: popIn 0.8s ease forwards;
+  animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes popIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.contact-section {
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  border-top: 1px solid #dee2e6;
+}
+
+/* --------------------- */
+
+.footer {
+  background-color: #343a40;
+  color: white;
+  padding: 40px 0;
+}
+
+/* Section Footer */
+
+.social-icon {
+  font-size: 1.6rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.social-icon:hover {
+  transform: scale(1.3) rotate(5deg);
+  color: #0dcaf0;
+}
+
+/* Animasi masuk */
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 1.2s ease forwards;
+}
+.animate-slide {
+  transform: translateY(20px);
+  opacity: 0;
+  animation: slideUp 1s ease forwards;
+}
+.animate-pop {
+  transform: scale(0.8);
+  opacity: 0;
+  animation: popIn 1s ease forwards;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes popIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ----------------------------------- */
